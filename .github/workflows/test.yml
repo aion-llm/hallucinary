@@ -1,0 +1,11 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check entries
+        run: ./test-entries.sh
+      - name: Check random-entry
+        run: ./test-random-entry.sh

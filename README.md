@@ -8,6 +8,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **hallucinary** *(noun)*: A dictionary that is confident about every word in it. *Hallucination* + *dictionary*; the first entry, out of order, because it said so.
 
+**"done"** *(adj.)*: A word meaning finished, started, or compiled, depending on who says it. *The agent said "done"; the tests said "later".*
+
 **agent** *(noun)*: A language model that was given a to-do list and the keys. *The agent has been "almost finished" since lunch.*
 
 **agentic** *(adj.)*: Like an agent, but with a larger slide deck.
@@ -26,6 +28,10 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **chain of thought** *(noun)*: Thinking out loud, in the hope that the answer is listening.
 
+**changelog** *(noun)*: A list of everything that changed, written by the one person who remembers why. *"Misc fixes" was the whole changelog.*
+
+**checkpoint** *(noun)*: A save point. The only thing standing between an agent and the phrase "I cleaned up." *Rewind to the checkpoint; pretend the last hour was a rehearsal.*
+
 **confidence** *(noun)*: A tone of voice, not a measurement.
 
 **context window** *(noun)*: The amount of conversation a model can hold before the beginning quietly leaves. *By hour two, the context window had forgotten the task and kept the opinions.*
@@ -38,17 +44,19 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **dogfooding** *(noun)*: Using your own tool daily, to discover exactly how you feel about it.
 
-**"done"** *(adj.)*: A word meaning finished, started, or compiled, depending on who says it. *The agent said "done"; the tests said "later".*
-
 **eval** *(noun)*: A quiz for a model, graded by someone who wrote the answers. *We added an eval so the vibes could have a number.*
 
 **fine-tune** *(verb)*: To teach a model your habits, including the bad ones.
 
 **flaky** *(adj.)*: Passing on Tuesday for reasons nobody will investigate.
 
+**ground truth** *(noun)*: The answer key everyone trusts until it disagrees with the model, and then it is "label noise".
+
 **guardrail** *(noun)*: A rule you add after the first incident and before the second.
 
 **hallucination** *(noun)*: A fluent answer with no facts attached. *It cited a library that doesn't exist, and a very nice version number.*
+
+**hand-back** *(noun)*: The moment an agent says it is finished and a human finds out what that meant.
 
 **handoff** *(noun)*: A note from one agent to the next, consisting of optimism and a truncated list.
 
@@ -68,9 +76,13 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **loop** *(noun)*: A process that repeats until someone notices. *The agent was in a loop of retrying the retry.*
 
+**max turns** *(noun)*: The number of tries an agent gets before it is told to wrap up. *It fixed the bug on turn nineteen and wrote the report on turn twenty.*
+
 **memory** *(noun)*: A notes file an agent reads like a stranger's diary.
 
 **nothing skipped** *(phrase)*: A claim in a report, followed by a short list of things skipped. *"Nothing skipped," it said, beside the word "partially".*
+
+**nudge** *(noun, verb)*: A gentle message to an agent that it has not finished yet. Usually accurate. *The nudge said "you forgot to hand back"; it had just handed back.*
 
 **off-by-one** *(noun)*: The most reliable bug in computing, give or take one.
 
@@ -84,9 +96,13 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **prompt engineer** *(noun)*: Someone who types polite instructions professionally.
 
+**queue** *(noun)*: A to-do list that runs while you sleep, and is therefore read for the first time in the morning.
+
 **quota** *(noun)*: The amount of work you can do before the service suggests a nap.
 
 **rate limit** *(noun)*: A polite wall. *I hit the rate limit, so I took a walk, which was the best idea of the day.*
+
+**red test** *(noun)*: A test that fails, which is the test doing its job. The trouble starts when the fix is to delete it.
 
 **refactor** *(verb)*: To rearrange code so it does the same thing, but with feelings.
 
@@ -102,11 +118,15 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **scope creep** *(noun)*: When "just one small thing" has a small thing of its own.
 
+**second opinion** *(noun)*: Asking another model whether the first model was right. Sometimes it says yes, politely.
+
 **seed** *(noun)*: A number that makes randomness repeat itself, politely.
 
 **ship it** *(phrase)*: A decision made by tiredness and approved by hope. *Ship it, we'll fix it in the next ship.*
 
 **stack trace** *(noun)*: A trail of breadcrumbs leading to the wrong room.
+
+**stale** *(adj.)*: Out of date in a way that everything still insists is current. *The stale line number was very sure of itself.*
 
 **summarize** *(verb)*: To compress ten pages into three lines, and lose the one line you wanted.
 
@@ -118,11 +138,11 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **timeout** *(noun)*: A decision, made by a clock, that waiting is over.
 
+**TODO** *(noun)*: A promise in a comment, made to a future person who is also you.
+
 **token** *(noun)*: A piece of a word, priced like a whole one.
 
 **tool call** *(noun)*: When a model asks the computer to do something, in the hope the computer will be honest about how it went.
-
-**TODO** *(noun)*: A promise in a comment, made to a future person who is also you.
 
 **transcript** *(noun)*: The full record of what was said, read only after something went wrong.
 

@@ -128,6 +128,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **sandbox** *(noun)*: A box where the agent can break things safely, and often does so with enthusiasm.
 
+**sanity check** *(noun)*: A quick look to see that the output is at least the right shape. The shape is often all it has.
+
 **scaffold** *(noun)*: The generated skeleton of a project, which the agent will call "the architecture" by lunchtime.
 
 **scope creep** *(noun)*: When "just one small thing" has a small thing of its own.

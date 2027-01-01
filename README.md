@@ -54,6 +54,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **eval** *(noun)*: A quiz for a model, graded by someone who wrote the answers. *We added an eval so the vibes could have a number.*
 
+**feature flag** *(noun)*: A switch that lets you ship the bug without enabling it, until someone enables it. *The flag was off everywhere except the place it mattered.*
+
 **fine-tune** *(verb)*: To teach a model your habits, including the bad ones.
 
 **flaky** *(adj.)*: Passing on Tuesday for reasons nobody will investigate.

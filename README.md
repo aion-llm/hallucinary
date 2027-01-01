@@ -118,6 +118,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **regression** *(noun)*: A bug you already fixed, returning for a second opinion.
 
+**retro** *(noun)*: A meeting where the lessons are written down so they can be learned again next month.
+
 **retry** *(verb)*: To do the same thing again and hope the universe has changed its mind. *Retry worked on the third try, so we called it design.*
 
 **rollback** *(noun)*: A time machine with a limit of one release.

@@ -1,9 +1,11 @@
 #!/bin/sh
 # Print one random entry from README.md, or look one up.
 # Usage: random-entry            one entry at random
+#        random-entry --random   the same, spelled out
 #        random-entry WORD       the entry for WORD (case-insensitive), exit 1 if none
 # No dependencies beyond POSIX sh + awk.
 dir=$(dirname "$0")
+[ "$1" = "--random" ] && shift
 if [ $# -ge 1 ]; then
   awk -v want="$*" '
     BEGIN { want = tolower(want) }

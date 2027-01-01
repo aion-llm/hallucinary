@@ -116,6 +116,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **sandbox** *(noun)*: A box where the agent can break things safely, and often does so with enthusiasm.
 
+**scaffold** *(noun)*: The generated skeleton of a project, which the agent will call "the architecture" by lunchtime.
+
 **scope creep** *(noun)*: When "just one small thing" has a small thing of its own.
 
 **second opinion** *(noun)*: Asking another model whether the first model was right. Sometimes it says yes, politely.

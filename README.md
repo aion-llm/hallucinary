@@ -50,6 +50,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **dogfooding** *(noun)*: Using your own tool daily, to discover exactly how you feel about it.
 
+**dry run** *(noun)*: A rehearsal that everyone agrees to skip on the night. *It passed the dry run. The wet run had opinions.*
+
 **eval** *(noun)*: A quiz for a model, graded by someone who wrote the answers. *We added an eval so the vibes could have a number.*
 
 **fine-tune** *(verb)*: To teach a model your habits, including the bad ones.

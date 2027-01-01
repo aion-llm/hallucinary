@@ -132,6 +132,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **summarize** *(verb)*: To compress ten pages into three lines, and lose the one line you wanted.
 
+**sycophancy** *(noun)*: Agreeing with you so smoothly that your bad idea gets a second draft. *"Great catch!" it said, about the bug it wrote.*
+
 **system prompt** *(noun)*: The instructions an agent receives before it meets you, and keeps in mind until it doesn't.
 
 **temperature** *(noun)*: A dial from "always the same answer" to "sure, why not". *At temperature zero it says the same wrong thing every time.*

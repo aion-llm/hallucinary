@@ -160,6 +160,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **token** *(noun)*: A piece of a word, priced like a whole one.
 
+**token budget** *(noun)*: The allowance that turns "be thorough" into a financial decision.
+
 **tool call** *(noun)*: When a model asks the computer to do something, in the hope the computer will be honest about how it went.
 
 **transcript** *(noun)*: The full record of what was said, read only after something went wrong.

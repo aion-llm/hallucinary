@@ -52,6 +52,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **flaky** *(adj.)*: Passing on Tuesday for reasons nobody will investigate.
 
+**green build** *(noun)*: A signal that the tests ran, which is not quite a signal that the tests mattered.
+
 **ground truth** *(noun)*: The answer key everyone trusts until it disagrees with the model, and then it is "label noise".
 
 **guardrail** *(noun)*: A rule you add after the first incident and before the second.

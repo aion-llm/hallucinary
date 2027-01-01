@@ -1,0 +1,8 @@
+#!/bin/sh
+# Print one random entry from README.md. No dependencies beyond POSIX sh + awk.
+dir=$(dirname "$0")
+awk -v seed="$$$(date +%s)" '
+  BEGIN { srand(seed) }
+  /^\*\*/ { n++; if (rand() * n < 1) pick = $0 }
+  END { if (n) print pick }
+' "$dir/README.md"

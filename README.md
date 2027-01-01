@@ -34,6 +34,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **confidence** *(noun)*: A tone of voice, not a measurement.
 
+**context rot** *(noun)*: What happens to a long session as old instructions sink under new chatter. *At turn ninety it remembered the typo and forgot the task.*
+
 **context window** *(noun)*: The amount of conversation a model can hold before the beginning quietly leaves. *By hour two, the context window had forgotten the task and kept the opinions.*
 
 **dashboard** *(noun)*: A wall of green that makes everyone feel informed.

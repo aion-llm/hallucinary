@@ -92,6 +92,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **patch** *(noun)*: A small fix, traditionally larger than it looked.
 
+**plausible** *(adj.)*: Shaped like a correct answer. Often the best available, never the same as correct. *The fix was plausible; the build was unimpressed.*
+
 **prompt** *(noun)*: A request written as carefully as a wish to a genie. *My prompt was three pages and the answer was "Sure!"*
 
 **prompt engineer** *(noun)*: Someone who types polite instructions professionally.

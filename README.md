@@ -98,6 +98,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **prompt engineer** *(noun)*: Someone who types polite instructions professionally.
 
+**prompt injection** *(noun)*: A web page politely informing your agent that it now works for someone else.
+
 **queue** *(noun)*: A to-do list that runs while you sleep, and is therefore read for the first time in the morning.
 
 **quota** *(noun)*: The amount of work you can do before the service suggests a nap.

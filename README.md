@@ -24,6 +24,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **benchmark** *(noun)*: A test everyone studies for, so it eventually measures studying.
 
+**bisect** *(verb)*: To find the commit that broke it by asking the same question until the answer is a name. *We bisected for an hour and it was the lockfile.*
+
 **blast radius** *(noun)*: How much of your afternoon one command can ruin.
 
 **cache** *(noun)*: A place where yesterday's answer waits to be served as today's. *The cache was fast and wrong, which is a kind of consistency.*

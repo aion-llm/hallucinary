@@ -72,6 +72,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **happy path** *(noun)*: The route where nothing goes wrong, used mostly for demos.
 
+**heartbeat** *(noun)*: A small file that proves something was alive a minute ago. *The heartbeat was fresh. The watcher had been dead for an hour.*
+
 **human in the loop** *(noun)*: A person placed near the process to say "looks fine" at the right moment.
 
 **idempotent** *(adj.)*: Safe to run twice, which you'll find out when you run it twice.

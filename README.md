@@ -174,6 +174,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **works on my machine** *(phrase)*: A statement of fact and a cry for help. *It works on my machine, and the machine is no longer here.*
 
+**worktree** *(noun)*: A second copy of the repo where an agent can be wrong without an audience. *Each experiment got its own worktree and its own regrets.*
+
 **yak shaving** *(noun)*: Fixing the thing that's blocking the thing that's blocking the thing.
 
 **zero-shot** *(adj.)*: Attempted on the first try, with no examples and a lot of nerve.

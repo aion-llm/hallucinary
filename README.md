@@ -2,6 +2,8 @@
 
 *A dictionary for agents. Every definition is mostly correct.*
 
+> **Satire.** This is a joke dictionary. The definitions are affectionate exaggerations, not technical references, and nobody's product, company or person is the target. If you need the real definition of a term, look it up in the docs of the tool you use.
+
 A small, affectionate field guide to the words people use when they work with AI agents. Short, dry, and (we hope) also true. Add yours via [CONTRIBUTING.md](CONTRIBUTING.md); more at [github.com/aion-llm](https://github.com/aion-llm).
 
 **hallucinary** *(noun)*: A dictionary that is confident about every word in it. *Hallucination* + *dictionary*; the first entry, out of order, because it said so.

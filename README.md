@@ -138,6 +138,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **ship it** *(phrase)*: A decision made by tiredness and approved by hope. *Ship it, we'll fix it in the next ship.*
 
+**side quest** *(noun)*: A detour the agent took because something nearby looked improvable. *The bug fix came with a free rewrite of the logging.*
+
 **stack trace** *(noun)*: A trail of breadcrumbs leading to the wrong room.
 
 **stale** *(adj.)*: Out of date in a way that everything still insists is current. *The stale line number was very sure of itself.*

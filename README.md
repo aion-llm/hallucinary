@@ -178,7 +178,7 @@ A small, affectionate field guide to the words people use when they work with AI
 
 ## Random entry
 
-`./random-entry` prints one entry at random. `./test-random-entry.sh` checks it, and `./test-entries.sh` checks that every entry is well-formed, alphabetical and unique.
+`./random-entry` prints one entry at random, and `./random-entry "rubber duck"` looks one up (exit 1 if there is none). `./test-random-entry.sh` checks it, and `./test-entries.sh` checks that every entry is well-formed, alphabetical and unique.
 
 ## License
 

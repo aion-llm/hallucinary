@@ -20,6 +20,8 @@ A small, affectionate field guide to the words people use when they work with AI
 
 **babysit** *(verb)*: To watch a running agent so closely that you could have just done the task. *I babysat it for three hours; it saved me twenty minutes.*
 
+**backlog** *(noun)*: A list of things to do later, which is where they go to become things to do never. *The backlog grew faster than the agent shipped.*
+
 **benchmark** *(noun)*: A test everyone studies for, so it eventually measures studying.
 
 **blast radius** *(noun)*: How much of your afternoon one command can ruin.
